@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:38:48.842Z",
+  "generatedAt": "2027-01-02T14:37:42.988Z",
   "delayed": true,
   "delayNote": "Delayed public market data; scheduled refresh approximately hourly. ETF holdings are updated less frequently.",
   "etfs": [
@@ -6142,7 +6142,7 @@
           "daily": -0.11503898225657672,
           "week": -1.2189176253524558,
           "month": -4.98671624282202,
-          "ytd": 3.6049833041934765,
+          "ytd": 3.6049940832490135,
           "contribution": -0.0015185145657868127
         },
         {
@@ -6198,7 +6198,7 @@
           "daily": -1.1194038522049476,
           "week": -1.0251923820387865,
           "month": -1.8963391472209157,
-          "ytd": 13.927439927652795,
+          "ytd": 13.927447553793337,
           "contribution": -0.012985084685577393
         },
         {
@@ -6240,7 +6240,7 @@
           "daily": 0.9648784253184051,
           "week": 2.294056308654846,
           "month": 4.97592295345104,
-          "ytd": 43.262343201143835,
+          "ytd": 43.262355970682066,
           "contribution": 0.008490930142801965
         },
         {
@@ -11445,7 +11445,7 @@
           "daily": -2.76090557702926,
           "week": -2.5995575221238965,
           "month": -8.137715179968696,
-          "ytd": 49.89299057689331,
+          "ytd": 49.89298060923151,
           "contribution": -0.17448923246824927
         },
         {
@@ -87508,16 +87508,16 @@
       "id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC-USD",
-      "price": 46954.44921875,
+      "price": 46834.48828125,
       "currency": "USD",
       "performance": {
-        "day": -0.8266795439838992,
-        "week": -4.7531587660636365,
-        "month": -11.005199755856088,
-        "ytd": -0.8266795439838992,
-        "year": -47.796310771176145,
-        "threeYear": 9.583309820384155,
-        "fiveYear": 1.0683429749140716
+        "day": -1.0800511561492643,
+        "week": -4.996498866063659,
+        "month": -11.232566913762177,
+        "ytd": -1.0800511561492643,
+        "year": -47.92968265829324,
+        "threeYear": 9.303342388135881,
+        "fiveYear": 0.8101298901783016
       },
       "history": [
         {
@@ -94826,15 +94826,12 @@
         },
         {
           "date": "2027-01-02",
-          "close": 46954.44921875
+          "close": 46834.48828125
         }
       ]
     }
   ],
   "warnings": [
-    "Top holdings SPYL.DE: 401 Unauthorized",
-    "Top holdings EXUS.DE: 401 Unauthorized",
-    "Holding ROG.SW: 404 Not Found",
-    "Top holdings IS3N.DE: 401 Unauthorized"
+    "Holding ROG.SW: 404 Not Found"
   ]
 }
